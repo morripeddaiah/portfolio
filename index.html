@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morri Peddaiah — AI, Data &amp; Web Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio featuring live wireframe build-in animations, multiplayer design cursors, 3D project showcase, interactive demos, and ML journey."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!-- Ambient radial crimson background glow -->
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="ambient-orb orb-1"></div>
+      <div class="ambient-orb orb-2"></div>
+      <div class="ambient-grid"></div>
+    </div>
+
+    <!-- Floating Pill Navigation -->
+    <nav class="floating-nav" id="floating-nav" aria-label="Primary Navigation">
+      <a href="#home" class="nav-brand" id="nav-brand-badge">AR</a>
+      <div class="nav-links">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#work" class="nav-link" data-section="work">Work</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </div>
+      <button
+        type="button"
+        class="nav-replay-btn"
+        id="replay-animations-btn"
+        title="Replay wireframe build animations"
+        aria-label="Replay wireframe build animations"
+      >
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+          <path d="M3 3v5h5" />
+        </svg>
+      </button>
+    </nav>
+
+    <!-- =====================================================================
+         HERO SECTION
+    ====================================================================== -->
+    <header id="home" class="hero-section">
+      <div class="hero-topbar">
+        <div class="hero-meta-left">
+          <div class="mono-label" id="hero-role">ASPIRING AI &amp; ML ENGINEER</div>
+          <div class="mono-sublabel" id="hero-subrole">B.TECH CSE STUDENT</div>
+        </div>
+        <div class="hero-meta-right">
+          <span class="status-pill">
+            <span id="hero-availability">OPEN TO INTERNSHIPS</span>
+            <span class="pulse-plus">+</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <!-- Giant Stroke-to-Fill SVG Backdrop Word -->
+        <div class="hero-backdrop-wrap" aria-hidden="true">
+          <svg
+            class="hero-svg-word"
+            viewBox="0 0 1200 290"
+            preserveAspectRatio="xMidYMid meet"
+          >
+            <defs>
+              <linearGradient id="portfolioGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ff3b3b" />
+                <stop offset="65%" stop-color="#e01e26" />
+                <stop offset="100%" stop-color="#8b1015" />
+              </linearGradient>
+              <filter id="redGlow" x="-10%" y="-20%" width="120%" height="140%">
+                <feGaussianBlur stdDeviation="5" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+            <text
+              x="50%"
+              y="240"
+              text-anchor="middle"
+              class="hero-stroke-text"
+              id="hero-stroke-text"
+            >
+              PORTFOLIO
+            </text>
+            <text
+              x="50%"
+              y="240"
+              text-anchor="middle"
+              class="hero-fill-text"
+              id="hero-fill-text"
+            >
+              PORTFOLIO
+            </text>
+          </svg>
+        </div>
+
+        <!-- Center Portrait -->
+        <div class="hero-portrait-wrap" id="hero-portrait-wrap">
+          <!-- Populated dynamically (custom image or crisp vector studio portrait) -->
+        </div>
+
+        <!-- Left Hero Copy -->
+        <div class="hero-left-copy">
+          <span class="script-greeting" id="hero-greeting">Hello, I'm</span>
+          <h1 class="hero-name" id="hero-name">ALEX<br />RIVERA</h1>
+          <div class="hero-subtitle" id="hero-subtitle">ASPIRING AI &amp; ML ENGINEER</div>
+          <p class="hero-tagline" id="hero-tagline"></p>
+        </div>
+
+        <!-- Right Hero Stats -->
+        <div class="hero-right-stats" id="hero-stats"></div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===================================================================
+           01 / ABOUT
+      ==================================================================== -->
+      <section id="about" class="section-block wireframe-section" data-wf-section="about">
+        <div class="cursor-layer" aria-hidden="true"></div>
+        <div class="section-kicker mono-index" id="about-index">01 / ABOUT</div>
+
+        <div class="about-grid">
+          <div class="about-left-col">
+            <div class="wf-node" data-wf-label="Text" data-wf-order="0" data-wf-dim="380 × 124">
+              <h2 class="about-heading" id="about-heading">Background &amp;<br />approach</h2>
+            </div>
+
+            <div class="wf-node" data-wf-label="Metadata" data-wf-order="1" data-wf-dim="380 × 192">
+              <div class="about-details-table" id="about-details"></div>
+            </div>
+
+            <div class="wf-node" data-wf-label="Photo" data-wf-order="2" data-wf-dim="380 × 250">
+              <div class="about-photo-card" id="about-photo-card"></div>
+            </div>
+          </div>
+
+          <div class="about-right-col">
+            <div class="wf-node" data-wf-label="Text" data-wf-order="3" data-wf-dim="760 × 310">
+              <p class="about-lead" id="about-lead"></p>
+            </div>
+
+            <div class="wf-node" data-wf-label="Text" data-wf-order="4" data-wf-dim="760 × 116">
+              <p class="about-secondary" id="about-secondary"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           02 / INTERNSHIPS
+      ==================================================================== -->
+      <section id="internships" class="section-block wireframe-section" data-wf-section="internships">
+        <div class="cursor-layer" aria-hidden="true"></div>
+        <div class="section-kicker mono-index" id="internships-index">02 / INTERNSHIPS</div>
+
+        <div class="section-header-row">
+          <div class="wf-node" data-wf-label="Heading" data-wf-order="0" data-wf-dim="415 × 154">
+            <h2 class="display-title">
+              <span class="white-word" id="internships-title-white">MY</span><br />
+              <span class="red-word" id="internships-title-red">INTERNSHIPS.</span>
+            </h2>
+          </div>
+
+          <div class="wf-node" data-wf-label="Text" data-wf-order="1" data-wf-dim="380 × 64">
+            <p class="section-side-note" id="internships-side-note"></p>
+          </div>
+        </div>
+
+        <div class="internships-grid" id="internships-grid"></div>
+      </section>
+
+      <!-- ===================================================================
+           03 / PROJECTS
+      ==================================================================== -->
+      <section id="work" class="section-block wireframe-section" data-wf-section="projects">
+        <div class="cursor-layer" aria-hidden="true"></div>
+        <div class="section-kicker mono-index" id="projects-index">03 / PROJECTS</div>
+
+        <div class="section-header-row">
+          <div class="wf-node" data-wf-label="Heading" data-wf-order="0" data-wf-dim="450 × 154">
+            <h2 class="display-title">
+              <span class="white-word" id="projects-title-white">THINGS I'VE</span><br />
+              <span class="red-word" id="projects-title-red">BUILT.</span>
+            </h2>
+          </div>
+
+          <div class="wf-node" data-wf-label="Text" data-wf-order="1" data-wf-dim="390 × 64">
+            <p class="section-side-note" id="projects-side-note"></p>
+          </div>
+        </div>
+
+        <!-- 3D Perspective Showcase Carousel -->
+        <div class="wf-node" data-wf-label="Projects" data-wf-order="2" data-wf-dim="1200 × 380">
+          <div class="carousel-wrapper">
+            <button type="button" class="carousel-arrow prev" id="carousel-prev" aria-label="Previous project">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+
+            <div class="carousel-stage" id="carousel-stage"></div>
+
+            <button type="button" class="carousel-arrow next" id="carousel-next" aria-label="Next project">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+          <div class="carousel-dots" id="carousel-dots"></div>
+        </div>
+
+        <p class="projects-subnote" id="projects-subnote"></p>
+
+        <!-- 5-Column Project Metric Breakdown -->
+        <div class="wf-node" data-wf-label="Project Cards" data-wf-order="3" data-wf-dim="1200 × 410">
+          <div class="project-metrics-grid" id="project-metrics-grid"></div>
+        </div>
+
+        <div style="margin-top: 22px;">
+          <button type="button" class="view-all-certs-btn" id="view-all-projects-btn">
+            Explore all projects &amp; GitHub repositories
+          </button>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           04 / CAPABILITIES — THE TOOLKIT
+      ==================================================================== -->
+      <section id="skills" class="section-block wireframe-section" data-wf-section="toolkit">
+        <div class="cursor-layer" aria-hidden="true"></div>
+        <div class="section-kicker mono-index" id="toolkit-index">04 / CAPABILITIES</div>
+
+        <div class="section-header-row">
+          <div class="wf-node" data-wf-label="Heading" data-wf-order="0" data-wf-dim="380 × 154">
+            <h2 class="display-title">
+              <span class="white-word" id="toolkit-title-white">THE</span><br />
+              <span class="red-word" id="toolkit-title-red">TOOLKIT.</span>
+            </h2>
+          </div>
+
+          <div class="wf-node" data-wf-label="Text" data-wf-order="1" data-wf-dim="370 × 64">
+            <p class="section-side-note" id="toolkit-side-note"></p>
+          </div>
+        </div>
+
+        <div class="toolkit-grid" id="toolkit-grid"></div>
+      </section>
+
+      <!-- ===================================================================
+           05 / CERTIFICATES
+      ==================================================================== -->
+      <section id="certificates" class="section-block wireframe-section" data-wf-section="certificates">
+        <div class="cursor-layer" aria-hidden="true"></div>
+        <div class="section-kicker mono-index" id="certificates-index">05 / CREDENTIALS</div>
+
+        <div class="section-header-row">
+          <div class="wf-node" data-wf-label="Heading" data-wf-order="0" data-wf-dim="460 × 154">
+            <h2 class="display-title">
+              <span class="white-word" id="certificates-title-white">MY</span><br />
+              <span class="red-word" id="certificates-title-red">CERTIFICATES.</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="certificates-grid" id="certificates-grid"></div>
+
+        <div class="wf-node" data-wf-label="Action" data-wf-order="4" data-wf-dim="1200 × 50">
+          <button type="button" class="view-all-certs-btn" id="view-all-certs-btn">
+            View all 5 certificates
+          </button>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           06 / JOURNEY TIMELINE
+      ==================================================================== -->
+      <section id="journey" class="section-block wireframe-section" data-wf-section="journey">
+        <div class="cursor-layer" aria-hidden="true"></div>
+        <div class="section-kicker mono-index" id="journey-index">06 / TIMELINE</div>
+
+        <div class="section-header-row">
+          <div class="wf-node" data-wf-label="Heading" data-wf-order="0" data-wf-dim="360 × 154">
+            <h2 class="display-title">
+              <span class="white-word" id="journey-title-white">MY</span><br />
+              <span class="red-word" id="journey-title-red">JOURNEY.</span>
+            </h2>
+          </div>
+
+          <div class="wf-node" data-wf-label="Text" data-wf-order="1" data-wf-dim="360 × 64">
+            <p class="section-side-note" id="journey-side-note"></p>
+          </div>
+        </div>
+
+        <div class="wf-node" data-wf-label="Chart" data-wf-order="2" data-wf-dim="1200 × 360">
+          <div class="journey-timeline-wrap">
+            <!-- Glowing SVG Spline Curve -->
+            <svg class="journey-curve-svg" viewBox="0 0 1200 130" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <filter id="curveGlow" x="-10%" y="-40%" width="120%" height="180%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <path
+                class="journey-curve-track"
+                d="M 40,95 C 210,95 250,42 400,52 C 560,62 630,96 790,64 C 950,34 1030,22 1165,18"
+              />
+              <path
+                class="journey-curve-line"
+                id="journey-curve-line"
+                filter="url(#curveGlow)"
+                d="M 40,95 C 210,95 250,42 400,52 C 560,62 630,96 790,64 C 950,34 1030,22 1165,18"
+              />
+            </svg>
+
+            <div class="journey-nodes-grid" id="journey-nodes-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           TECH MARQUEE STRIP
+      ==================================================================== -->
+      <div class="marquee-strip" aria-label="Technology ticker">
+        <div class="marquee-track" id="marquee-track"></div>
+      </div>
+    </main>
+
+    <!-- =====================================================================
+         CONTACT & FOOTER SECTION
+    ====================================================================== -->
+    <footer id="contact" class="section-block contact-section wireframe-section" data-wf-section="contact">
+      <div class="cursor-layer" aria-hidden="true"></div>
+
+      <div class="contact-layout">
+        <div class="contact-left">
+          <div class="wf-node" data-wf-label="Heading" data-wf-order="0" data-wf-dim="540 × 140">
+            <h2 class="contact-heading">
+              <span class="white-word" id="contact-heading-top">LET'S BUILD</span><br />
+              <span class="red-word" id="contact-heading-bottom">SOMETHING SMART.</span>
+            </h2>
+          </div>
+
+          <div class="wf-node" data-wf-label="Text" data-wf-order="1" data-wf-dim="540 × 30">
+            <p class="contact-subtitle" id="contact-subtitle"></p>
+          </div>
+
+          <div class="wf-node" data-wf-label="Actions" data-wf-order="2" data-wf-dim="540 × 150">
+            <div class="contact-cards-row" id="contact-cards-row"></div>
+            <div class="contact-pills-row" id="contact-pills-row"></div>
+            <div class="contact-socials-row" id="contact-socials-row"></div>
+          </div>
+
+          <div class="wf-node" data-wf-label="Form" data-wf-order="3" data-wf-dim="540 × 260">
+            <form class="visitor-form" id="visitor-form">
+              <div class="form-title">Visiting? Tell me who you are.</div>
+              <div class="form-row-2">
+                <label class="field-group">
+                  <span class="field-label">Your name</span>
+                  <input type="text" name="name" placeholder="Name" required />
+                </label>
+                <label class="field-group">
+                  <span class="field-label">Company or college</span>
+                  <input type="text" name="org" placeholder="Where you're from" />
+                </label>
+              </div>
+              <label class="field-group">
+                <span class="field-label">Message (optional)</span>
+                <input type="text" name="message" placeholder="Anything you'd like to say" />
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="say-hi-btn">Say hi</button>
+                <span class="form-feedback" id="form-feedback" role="status"></span>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right Column: Circular Constellation of Multiplayer Cursors -->
+        <div class="contact-right">
+          <div class="wf-node" data-wf-label="Swarm" data-wf-order="4" data-wf-dim="420 × 420">
+            <div class="cursor-swarm-box">
+              <canvas id="cursor-swarm-canvas" width="420" height="420" aria-label="Team cursor constellation"></canvas>
+              <div class="swarm-caption mono-label" id="swarm-caption">THE WHOLE TEAM IS ALREADY HERE</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Giant Outlined Footer Watermark -->
+      <div class="wf-node" data-wf-label="Footer" data-wf-order="5" data-wf-dim="1200 × 170">
+        <div class="footer-watermark" id="footer-watermark" aria-hidden="true">ALEX RIVERA</div>
+        <div class="footer-bottom-bar">
+          <span id="footer-copyright">© 2026 ALEX RIVERA</span>
+          <span id="footer-clock">BENGALURU, 00:00:00 IST</span>
+          <button type="button" class="back-to-top-btn" id="back-to-top-btn">BACK TO TOP ↑</button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Demo / Certificates Modal -->
+    <div class="modal-backdrop" id="portfolio-modal" hidden aria-modal="true" role="dialog">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <div class="mono-label" id="modal-kicker">INTERACTIVE DEMO</div>
+            <h3 class="modal-title" id="modal-title">Demo</h3>
+          </div>
+          <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-pill" id="toast-pill" role="status" aria-live="polite"></div>
+
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/cursors.js"></script>
+    <script defer src="./js/app.js"></script>
+  </body>
+</html>
